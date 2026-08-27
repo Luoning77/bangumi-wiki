@@ -20,15 +20,8 @@
 复制下面的命令，粘贴给你的 AI Agent 即可自动安装：
 
 ```
-请帮我安装 bangumi-wiki 技能：
-git clone https://github.com/roxyyn0304/bangumi-wiki.git 到你的 skills 目录
+请帮我安装 bangumi-wiki 技能：git clone https://github.com/roxyyn0304/bangumi-wiki.git 到你的 skills 目录
 ```
-
-| Agent | 安装路径 |
-|-------|----------|
-| Claude Code | `~/.claude/skills/bangumi-wiki` |
-| GitHub Copilot | `.github/skills/bangumi-wiki` |
-| DeepSeek Harness | `~/.dsh/skills/bangumi-wiki` |
 
 ## 📖 使用
 

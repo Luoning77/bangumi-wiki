@@ -20,15 +20,8 @@ English | [简体中文](README.md)
 Copy the command below and paste it to your AI Agent for automatic installation:
 
 ```
-Please install the bangumi-wiki skill:
-git clone https://github.com/roxyyn0304/bangumi-wiki.git to your skills directory
+Please install the bangumi-wiki skill: git clone https://github.com/roxyyn0304/bangumi-wiki.git to your skills directory
 ```
-
-| Agent | Installation Path |
-|-------|-------------------|
-| Claude Code | `~/.claude/skills/bangumi-wiki` |
-| GitHub Copilot | `.github/skills/bangumi-wiki` |
-| DeepSeek Harness | `~/.dsh/skills/bangumi-wiki` |
 
 ## 📖 Usage
 
