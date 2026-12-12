@@ -20,7 +20,7 @@
 复制下面的命令，粘贴给你的 AI Agent 即可自动安装：
 
 ```
-请帮我安装 bangumi-wiki 技能：git clone https://github.com/roxyyn0304/bangumi-wiki.git 到你的 skills 目录
+请帮我安装 bangumi-wiki 技能：git clone https://github.com/Luoning77/bangumi-wiki.git 到你的 skills 目录
 ```
 
 ## 📖 使用
@@ -74,4 +74,4 @@
 
 ---
 
-Made with ❤️ by [米萌 (MiMeng)](https://github.com/roxyyn0304)
+Made with ❤️ by [米萌 (MiMeng)](https://github.com/Luoning77)

@@ -20,7 +20,7 @@ English | [简体中文](README.md)
 Copy the command below and paste it to your AI Agent for automatic installation:
 
 ```
-Please install the bangumi-wiki skill: git clone https://github.com/roxyyn0304/bangumi-wiki.git to your skills directory
+Please install the bangumi-wiki skill: git clone https://github.com/Luoning77/bangumi-wiki.git to your skills directory
 ```
 
 ## 📖 Usage
@@ -74,4 +74,4 @@ This skill is based on the following Bangumi official and community resources:
 
 ---
 
-Made with ❤️ by [MiMeng](https://github.com/roxyyn0304)
+Made with ❤️ by [MiMeng](https://github.com/Luoning77)
